@@ -1,0 +1,23 @@
+{
+    "nextId":  4,
+    "messages":  [
+                     {
+                         "id":  1,
+                         "name":  "Ayah",
+                         "text":  "Halo semua, makan malam jam 7 ya",
+                         "time":  "11.55"
+                     },
+                     {
+                         "id":  2,
+                         "name":  "Ibu",
+                         "text":  "Siap! Aku masak rendang",
+                         "time":  "11.55"
+                     },
+                     {
+                         "id":  3,
+                         "name":  "Anak",
+                         "text":  "Aku sudah pulang sekolah",
+                         "time":  "11.57"
+                     }
+                 ]
+}
