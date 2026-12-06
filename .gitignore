@@ -1,11 +1,2 @@
-# runtime data (chat history lives here)
-data/*
-!data/messages.example.json
-
-# logs
-*.log
-
-# OS
+data/
 Thumbs.db
-Desktop.ini
-.DS_Store
